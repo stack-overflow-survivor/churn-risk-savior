@@ -1,14 +1,3 @@
----
-title: "🚨 AI Customer Churn Risk Savior"
-emoji: "🚀"
-colorFrom: "red"
-colorTo: "yellow"
-sdk: "docker"
-app_file: "app_simple.py"
-pinned: false
-python_version: "3.9"
----
-
 # AI Customer Churn Risk Savior
 
 Scores support tickets for churn risk with GPT 4o mini and escalates high risk cases to Slack and Jira.
